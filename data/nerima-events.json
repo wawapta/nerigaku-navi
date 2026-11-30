@@ -1,10 +1,15 @@
 {
-  "updated": "2026-11-30T11:27:56.340982+09:00",
+  "updated": "2026-12-01T03:32:28.725039+09:00",
   "items": [
     {
       "title": "練馬こぶしハーフマラソン2027（令和9年3月28日）（外部サイト）",
       "date": null,
       "url": "https://nerima-halfmarathon.jp/"
+    },
+    {
+      "title": "第320回アトリウムミニステージ（12月16日）（外部サイト）",
+      "date": null,
+      "url": "https://www.neribun.or.jp/event/detail_n.cgi?id=202602211771635980"
     },
     {
       "title": "第20回練馬大根引っこ抜き競技大会（12月6日）",
@@ -20,6 +25,11 @@
       "title": "ねりま漫画サロン（12月5日・6日・12日・13日）",
       "date": null,
       "url": "https://www.city.nerima.tokyo.jp/kankomoyoshi/bunka/oshirase/manga_tenji.html"
+    },
+    {
+      "title": "中里郷土の森企画展 じっくり観察！ねりまの野鳥 ～鳥たちの世界をのぞいてみよう（12月2日から令和9年3月1日）（外部サイト）",
+      "date": null,
+      "url": "https://nakazato.ces-net.jp/pg6414908.html"
     },
     {
       "title": "マルシェde延伸 大江戸線2026＆延伸オープンハウス（12月1日・2日）",
@@ -55,6 +65,11 @@
       "title": "【農業体験・マルシェ等】ねりまの農を楽しもう！",
       "date": null,
       "url": "https://www.city.nerima.tokyo.jp/kusei/koho/oshirase/nogyokanren_event.html"
+    },
+    {
+      "title": "障害者週間関連イベント",
+      "date": null,
+      "url": "https://www.city.nerima.tokyo.jp/kusei/koho/oshirase/shougaishashukan.html"
     }
   ],
   "error": null
